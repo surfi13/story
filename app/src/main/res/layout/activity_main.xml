@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Button
+            android:id="@+id/btnMorning"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:background="@color/black"
+            android:onClick="btnMorningClick"
+            android:text="@string/button_morning"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnDay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:background="@color/black"
+            android:onClick="btnDayClick"
+            android:text="@string/button_day"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnEvening"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:background="@color/black"
+            android:onClick="btnEveningClick"
+            android:text="@string/button_evening"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnNight"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:background="@color/black"
+            android:onClick="btnNightClick"
+            android:text="@string/button_night"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="470dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout">
+
+        <ImageView
+            android:id="@+id/imageEvening"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="invisible"
+            android:src="@drawable/evening" />
+
+        <ImageView
+            android:id="@+id/imageDay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="invisible"
+            android:src="@drawable/day" />
+
+        <ImageView
+            android:id="@+id/imageNight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/night"
+            android:visibility="invisible"
+            />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/layoutMorning"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible">
+
+            <ImageView
+                android:id="@+id/imageMorning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/morning" />
+
+
+            <Button
+                android:id="@+id/btnBalcon"
+                android:layout_width="175dp"
+                android:layout_height="60dp"
+                android:layout_marginStart="136dp"
+                android:layout_marginTop="376dp"
+                android:background="@android:color/transparent"
+                android:onClick="onBalconClick"
+                android:text=""
+                app:layout_constraintStart_toStartOf="@+id/imageMorning"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/btnSun"
+                android:layout_width="150dp"
+                android:layout_height="104dp"
+                android:layout_marginStart="196dp"
+                android:layout_marginTop="28dp"
+                android:background="@android:color/transparent"
+                android:onClick="onSunClick"
+                android:text=""
+                app:layout_constraintStart_toStartOf="@+id/imageMorning"
+                app:layout_constraintTop_toTopOf="@+id/imageMorning" />
+
+            <Button
+                android:id="@+id/btnSoler"
+                android:layout_width="80dp"
+                android:layout_height="117dp"
+                android:layout_marginEnd="80dp"
+                android:layout_marginBottom="148dp"
+                android:background="@android:color/transparent"
+                android:onClick="onSolerClick"
+                android:text=""
+                app:layout_constraintBottom_toBottomOf="@+id/imageMorning"
+                app:layout_constraintEnd_toEndOf="@+id/imageMorning" />
+
+            <Button
+                android:id="@+id/btnGg"
+                android:layout_width="81dp"
+                android:layout_height="120dp"
+                android:layout_marginStart="92dp"
+                android:layout_marginBottom="148dp"
+                android:background="@android:color/transparent"
+                android:onClick="onGgClick"
+                android:text=""
+                app:layout_constraintBottom_toBottomOf="@+id/imageMorning"
+                app:layout_constraintStart_toStartOf="@+id/imageMorning" />
+
+         </androidx.constraintlayout.widget.ConstraintLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
